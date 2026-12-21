@@ -28,17 +28,17 @@ TILE, TILE_EDGE = "#1b1b1b", "#2e2e2e"
 
 # ============================================================================ CONTENT
 NAME = "SHAURYA UPADHYAY"
-FOCUS = ["AI Engineer", "RAG", "AI Agents", "Software Engineering"]
+FOCUS = ["AI Agents", "Retrieval", "Evaluation", "Software Engineering"]
 TYPED = [
-    "building AI agents & RAG systems that ship",
+    "building AI agents, retrieval & eval systems",
     "#1 of 28,017 in a live-proctored analytics test",
     "top 100 of 1,400+ · XPRIZE Build with Gemini",
     "rank 14 of 2,200+ · IIT Madras Synaptix Frontier AI",
     "top 25 · TigerGraph × Hacker House Goa 2026",
-    "$5,000 Solana Foundation grantee · OWASP contributor",
+    "Memnoth PR #48 · OWASP OpenCRE · Solana grantee",
 ]
 # availability pill: (lead-in, roles in the gradient) + a quiet education chip next to it
-STATUS = ("Open to ", "AI/ML, SWE & SDE roles")
+STATUS = ("Open to ", "AI/ML, Research & SWE Internships · Summer 2027")
 EDU_CHIP = "B.Tech CSE · MUJ '29"
 
 # 4 x 3 wall; every row uses four different accents for its numbers.
@@ -55,8 +55,8 @@ ACHIEVEMENTS = [
          sub="security audit subsidy", accent="green"),
     dict(icon="merge", tag="OPEN SOURCE", metric="2", suffix="PRs merged", title="OWASP OpenCRE",
          sub="flagship · #837 · #993", accent="sky"),
-    dict(icon="rocket", tag="HACKATHON", metric="Top 10", suffix="/ 232", title="100x School × Superteam",
-         sub="India · $450 prize", accent="gold"),
+    dict(icon="rocket", tag="HACKATHON", metric="$450", suffix="prize", title="100x School × Superteam",
+         sub="India · Solana prize winner", accent="gold"),
     dict(icon="code", tag="OPEN SOURCE", metric="#65", suffix="/ 2,055", title="OpenCode'25",
          sub="about the top 3%", accent="violet"),
     dict(icon="medal", tag="NATIONALS", metric="Finalist", suffix="", title="CraftNCode Nationals",
@@ -106,10 +106,10 @@ PROJECTS = [
          tech=["Python", "GraphRAG", "Vector search", "TigerGraph", "React"],
          repo="BEAST04289/CaseVera", live="casevera.vercel.app"),
     dict(slug="dugtrio", name="DugTrio", icon="bolt", accent="sky",
-         category="VERIFIABLE SENTIMENT AGENT", award="TOP 10 / 232 · SUPERTEAM",
+         category="VERIFIABLE SENTIMENT AGENT", award="PRIZE WINNER · 100X × SUPERTEAM",
          desc="Telegram agent that scores crypto sentiment from X with RoBERTa and anchors every result "
               "on-chain as a verifiable IP asset.",
-         metrics=[("$5,000", "Solana grant"), ("$450", "prize"), ("Top 10", "of 232 teams")],
+         metrics=[("$5,000", "Solana grant"), ("$450", "hackathon prize"), ("Solana", "100x × Superteam")],
          tech=["Python", "RoBERTa", "FastAPI", "Web3.py", "Story Protocol"],
          repo="BEAST04289/DugTrio"),
 ]
@@ -213,8 +213,8 @@ def dot_grid(s: Svg, x: float, y: float, w: float, h: float, cx=0.5, cy=0.45, r=
 # ============================================================================ hero
 def build_hero() -> Svg:
     W, H = 1200, 420
-    s = Svg(W, H, "Shaurya Upadhyay: AI Engineer, RAG, AI Agents, Software Engineering",
-            "Banner with Shaurya Upadhyay's name, focus areas and a typed line cycling through achievements.")
+    s = Svg(W, H, "Shaurya Upadhyay: AI Engineer Intern @ Astrivya AI — AI Agents, Retrieval, Evaluation, Software Engineering",
+            "Banner with Shaurya Upadhyay's name, Astrivya AI role, focus areas and a typed line cycling through achievements.")
     keyframes_common(s)
     x0, y0, w, h = 10, 10, 1180, 400
     clip = s.clip_rect(x0, y0, w, h, 28)
@@ -233,9 +233,9 @@ def build_hero() -> Svg:
     s.add(f'<rect x="{x0 + .5}" y="{y0 + .5}" width="{w - 1}" height="{h - 1}" rx="27.5" stroke="{EDGE}"/>')
 
     cx = W / 2
-    ls = 6
+    ls = 4.5
     s.add('<g class="rise" style="animation-delay:.1s">'
-          + s.text(cx + ls / 2, 116, "HEY THERE, I'M", "m5", 15, MUTED, anchor="middle", ls=ls) + "</g>")
+          + s.text(cx + ls / 2, 116, "AI ENGINEER INTERN @ ASTRIVYA AI", "m5", 15, MUTED, anchor="middle", ls=ls) + "</g>")
 
     name_size, name_ls = 76, 2
     name_w = text_width(NAME, "d7", name_size, name_ls)

@@ -7,7 +7,7 @@
 
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Shaurya Upadhyay — AI Engineer · RAG · AI Agents · Software Engineering"/>
+<img src="assets/hero.svg" width="100%" alt="Shaurya Upadhyay — AI Engineer Intern @ Astrivya AI · AI Agents · Retrieval · Evaluation · Software Engineering"/>
 
 <a href="https://beast04289.github.io"><img src="assets/buttons/portfolio.svg" height="46" alt="Portfolio — beast04289.github.io"/></a>&nbsp;
 <a href="https://www.linkedin.com/in/shaurya--upadhyay/"><img src="assets/buttons/linkedin.svg" height="46" alt="LinkedIn"/></a>&nbsp;
@@ -16,19 +16,19 @@
 
 <br/>
 
-AI engineer in the making — I build **AI agents** and **RAG systems**, plus the backend and cloud that ship them.
-Second-year Computer Science undergrad at **Manipal University Jaipur**.
+I’m an **AI Engineer Intern at Astrivya AI** and a second-year CS student at **Manipal University Jaipur**.
+I build retrieval systems and test AI tools, from job eligibility checks to [regression tests for Memnoth](https://github.com/Astrivya/memnoth/pull/48).
 
 </div>
 
 > [!TIP]
-> **Open to AI/ML, SWE and SDE roles.** Reach me at [shaurya04289@gmail.com](mailto:shaurya04289@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/shaurya--upadhyay/).
+> **Open to AI/ML, Research Engineering and Software Engineering Internships · Summer 2027.** Reach me at [shaurya04289@gmail.com](mailto:shaurya04289@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/shaurya--upadhyay/).
 
 <br/>
 
 <img src="assets/headers/achievements.svg" width="100%" alt="01 — Hall of Fame"/>
 
-<img src="assets/achievements.svg" width="100%" alt="#1 of 28,017 in a live-proctored data analytics assessment (Bluestock, top 0.004%) · Top 100 of 1,400+ in XPRIZE Build with Gemini (top 7%) · Rank 14 of 2,200+ at IIT Madras Synaptix Frontier AI Hackathon (top 1%) · Top 25 at TigerGraph × Hacker House Goa 2026 · $5,000 Solana Foundation security audit subsidy · 2 PRs merged into OWASP OpenCRE · Top 10 of 232 at 100x School × Superteam India ($450 prize) · Rank 65 of 2,055 at OpenCode'25 · CraftNCode National Finalist · Wikimedia WikiTech Cohort 2 (top 100 nationally) · MUJ Student Excellence Award 2026 · AWS AI & ML Scholars graduate"/>
+<img src="assets/achievements.svg" width="100%" alt="#1 of 28,017 in a live-proctored data analytics assessment (Bluestock, top 0.004%) · Top 100 of 1,400+ in XPRIZE Build with Gemini (top 7%) · Rank 14 of 2,200+ at IIT Madras Synaptix Frontier AI Hackathon (top 1%) · Top 25 at TigerGraph × Hacker House Goa 2026 · $5,000 Solana Foundation security audit subsidy · 2 PRs merged into OWASP OpenCRE · Prize Winner — 100x School × Superteam India Solana Hackathon ($450) · Rank 65 of 2,055 at OpenCode'25 · CraftNCode National Finalist · Wikimedia WikiTech Cohort 2 (top 100 nationally) · MUJ Student Excellence Award 2026 · AWS AI & ML Scholars graduate"/>
 
 <p align="center"><sub>Also: <b>McKinsey.org Forward Program</b> · <b>Google GEAR</b> — Gemini Enterprise Agent Ready · <b>25+ Google Cloud Skill Badges</b></sub></p>
 
@@ -39,8 +39,14 @@ Second-year Computer Science undergrad at **Manipal University Jaipur**.
 <p align="center">
 <a href="https://github.com/BEAST04289/SchemeBot"><img src="assets/projects/sarthi-kalyan.svg" width="50%" alt="Sarthi Kalyan — multi-agent RAG assistant for 750+ welfare schemes. Top 100 of 1,400+ in XPRIZE Build with Gemini."/></a><a href="https://github.com/BEAST04289/iWEBIFY"><img src="assets/projects/iwebify.svg" width="50%" alt="iWebify — 9-stage LLM application compiler with a targeted repair engine."/></a>
 <a href="https://github.com/BEAST04289/Sentinel"><img src="assets/projects/sentinel.svg" width="50%" alt="Sentinel — RAG agent for SEC filings. Rank 14 of 2,200+ at IIT Madras Synaptix."/></a><a href="https://github.com/BEAST04289/AWS_AI-FOR-BHARAT"><img src="assets/projects/shield.svg" width="50%" alt="SHIELD — anti-scam AI on AWS: 8 minutes to 4.2 seconds, 91% accuracy, 97% lower API cost."/></a>
-<a href="https://github.com/BEAST04289/CaseVera"><img src="assets/projects/casevera.svg" width="50%" alt="CaseVera — AI investigation agent. Top 25 at TigerGraph × Hacker House Goa 2026."/></a><a href="https://github.com/BEAST04289/DugTrio"><img src="assets/projects/dugtrio.svg" width="50%" alt="DugTrio — verifiable sentiment agent. $5,000 Solana Foundation grant and $450 Superteam prize."/></a>
+<a href="https://github.com/BEAST04289/CaseVera"><img src="assets/projects/casevera.svg" width="50%" alt="CaseVera — AI investigation agent. Top 25 at TigerGraph × Hacker House Goa 2026."/></a><a href="https://github.com/BEAST04289/DugTrio"><img src="assets/projects/dugtrio.svg" width="50%" alt="DugTrio — verifiable sentiment agent. $5,000 Solana Foundation grant. Prize Winner — 100x School × Superteam India Solana Hackathon ($450)."/></a>
 </p>
+
+### Scout · Personal project
+
+I built a local job tracker that checks eligibility separately from skill fit. A role can match my stack and still require a different graduation year.
+
+The classifier matched **97 of 110 labels (88.2%)** across 30 public and 80 synthetic examples. All positive examples were synthetic, so recall on real eligible postings remains unmeasured. Built with Python, SQLite and JavaScript.
 
 <p align="center"><b>More projects</b></p>
 
@@ -48,7 +54,7 @@ Second-year Computer Science undergrad at **Manipal University Jaipur**.
 |:--|:--|:--|
 | [**N100 Financial Intelligence**](https://github.com/BEAST04289/N100-Financial-Intelligence) | Analytics platform for the Nifty 100 — 92 companies, 50+ KPIs, 16 API endpoints | Python · FastAPI · Streamlit |
 | [**VERITAS.AI**](https://github.com/BEAST04289/VERITAS.AI) | Generative-AI video detector built on physics checks | TypeScript · Python |
-| [**Avsarathi.ai**](https://github.com/BEAST04289/Avsarathi.ai) | WhatsApp-first scheme matching for NSFDC credit schemes · Smart India Hackathon 2026 | FastAPI · LangGraph · Gemini |
+| [**Avsarathi.ai**](https://github.com/BEAST04289/Avsarathi.ai) | Extended Sarthi Kalyan to match applicants with NSFDC credit schemes on WhatsApp · Smart India Hackathon 2026 | FastAPI · LangGraph · Gemini |
 | [**pre-dispatch-returns-risk**](https://github.com/BEAST04289/pre-dispatch-returns-risk) | Leakage-safe return-risk scoring with chronological validation | Python · FastAPI |
 | [**AI-IMAGE-GEN**](https://github.com/BEAST04289/AI-IMAGE-GEN) | Serverless AI image editor | AWS Bedrock · Lambda |
 
@@ -68,6 +74,12 @@ Second-year Computer Science undergrad at **Manipal University Jaipur**.
 <tr>
 <td width="50%" valign="top">
 
+### AI Engineer Intern
+**Astrivya AI** · Dec 2026 – present
+
+- Contributed [Memnoth PR #48](https://github.com/Astrivya/memnoth/pull/48), now merged. Added three Rust tests for an import time limit, including a Windows edge case where the clock reports zero elapsed time.
+- Used fixed durations to make the tests repeatable. Confirmed the regression test failed when I temporarily removed the existing zero-budget check.
+
 ### 📊 Data Analyst Intern
 **Bluestock Fintech** · Remote · Jul – Sep 2026
 
@@ -84,7 +96,7 @@ Coursework: data structures & algorithms · OOP · DBMS · probability & statist
 <td width="50%" valign="top">
 
 ### 🛡️ Open Source Contributor
-**OWASP OpenCRE** (OWASP flagship project) · Mar – Jul 2026
+**OWASP OpenCRE** (OWASP flagship project) · Mar – Aug 2026
 
 - Merged [**#837**](https://github.com/OWASP/OpenCRE/pull/837): fixed a production crash caused by variable shadowing in `get_by_tags()` and added a regression test, through maintainer review and CI
 - Merged [**#993**](https://github.com/OWASP/OpenCRE/pull/993): an 11-file code-quality pass plus a fix for a CodeQL-flagged **open redirect**, using HTTPS allowlisting and URL-scheme validation
