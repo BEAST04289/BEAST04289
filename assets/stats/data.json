@@ -11,7 +11,7 @@
   "items": [
    [
     "Python",
-    58.6
+    58.52
    ],
    [
     "TypeScript",
@@ -19,11 +19,11 @@
    ],
    [
     "JavaScript",
-    10.45
+    10.35
    ],
    [
     "HTML",
-    10.19
+    10.32
    ],
    [
     "C++",
@@ -31,7 +31,7 @@
    ],
    [
     "CSS",
-    3.98
+    4.03
    ],
    [
     "C",
@@ -45,16 +45,16 @@
   "repos": 24
  },
  "search": {
-  "prs": 17,
-  "merged_prs": 15,
-  "issues": 2,
-  "upstream_merged": 6,
+  "prs": 19,
+  "merged_prs": 17,
+  "issues": 3,
+  "upstream_merged": 8,
   "upstream_repos": [
    "Astrivya/memnoth",
    "AugustyaSingh/Radish",
    "OWASP/OpenCRE"
   ],
-  "commits": 410
+  "commits": 414
  },
  "calendar": {
   "days": {
@@ -781,15 +781,16 @@
    "2026-12-22": 0,
    "2026-12-23": 0,
    "2026-12-24": 1,
-   "2026-12-25": 3
+   "2026-12-25": 9,
+   "2026-12-26": 1
   },
   "totals": {
-   "commits": 420,
-   "issues": 2,
-   "prs": 17,
+   "commits": 424,
+   "issues": 3,
+   "prs": 19,
    "reviews": 0,
    "restricted": 0
   }
  },
- "updated": "2026-12-25T10:42:44+00:00"
+ "updated": "2026-12-26T10:11:38+00:00"
 }
