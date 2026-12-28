@@ -17,7 +17,7 @@
 <br/>
 
 I’m an **AI Engineer Intern at Astrivya AI** and a second-year CS student at **Manipal University Jaipur**.
-I build retrieval systems and test AI tools, from job eligibility checks to [regression tests for Memnoth](https://github.com/Astrivya/memnoth/pull/48).
+I build Rust infrastructure for AI coding agents and Python tools for retrieval and evaluation. My latest work covers [streaming and cancellation in Memnoth](https://github.com/Astrivya/memnoth/pull/131) and [Scout](https://beast04289.github.io/#scout), my local job search assistant.
 
 </div>
 
@@ -44,7 +44,7 @@ I build retrieval systems and test AI tools, from job eligibility checks to [reg
 
 ### Scout · Personal project
 
-I built a local job tracker that checks eligibility separately from skill fit. A role can match my stack and still require a different graduation year.
+I built a local job tracker that checks eligibility separately from skill fit. A role can match my stack and still require a different graduation year. Scout captures postings in the browser, tracks applications in SQLite and uses local Ollama models to draft answers for review.
 
 The classifier matched **97 of 110 labels (88.2%)** across 30 public and 80 synthetic examples. All positive examples were synthetic, so recall on real eligible postings remains unmeasured. Built with Python, SQLite and JavaScript.
 
@@ -77,8 +77,12 @@ The classifier matched **97 of 110 labels (88.2%)** across 30 public and 80 synt
 ### AI Engineer Intern
 **Astrivya AI** · Dec 2026 – present
 
-- Contributed [Memnoth PR #48](https://github.com/Astrivya/memnoth/pull/48), now merged. Added three Rust tests for an import time limit, including a Windows edge case where the clock reports zero elapsed time.
-- Used fixed durations to make the tests repeatable. Confirmed the regression test failed when I temporarily removed the existing zero-budget check.
+Six merged contributions to [Memnoth](https://github.com/Astrivya/memnoth), an open-source platform for AI coding agents.
+
+- **Streamable HTTP** · Routed progress to each request over Server-Sent Events, bounded the engine queue at 32 jobs and added 11 tests for streaming, disconnects and limits ([#131](https://github.com/Astrivya/memnoth/pull/131)).
+- **Model Context Protocol (MCP)** · Moved tool execution off the input loop so the server can receive cancellation requests during indexing and ingestion ([#109](https://github.com/Astrivya/memnoth/pull/109), [#94](https://github.com/Astrivya/memnoth/pull/94)). I also corrected the [tool counts in the MCP documentation](https://github.com/Astrivya/memnoth/pull/93).
+- **CLI safeguards** · Added confirmation before removing team or organisation members. A maintainer rebased [my PR #86](https://github.com/Astrivya/memnoth/pull/86) and merged it through [#99](https://github.com/Astrivya/memnoth/pull/99).
+- **Regression testing** · Reproduced a Windows timer edge case with three deterministic Rust tests ([#48](https://github.com/Astrivya/memnoth/pull/48)).
 
 ### 📊 Data Analyst Intern
 **Bluestock Fintech** · Remote · Jul – Sep 2026
