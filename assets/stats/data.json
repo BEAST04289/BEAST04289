@@ -47,14 +47,14 @@
  "search": {
   "prs": 22,
   "merged_prs": 19,
-  "issues": 5,
+  "issues": 40,
   "upstream_merged": 10,
   "upstream_repos": [
    "Astrivya/memnoth",
    "AugustyaSingh/Radish",
    "OWASP/OpenCRE"
   ],
-  "commits": 426
+  "commits": 428
  },
  "calendar": {
   "days": {
@@ -786,15 +786,16 @@
    "2026-12-27": 4,
    "2026-12-28": 8,
    "2026-12-29": 2,
-   "2026-12-30": 0
+   "2026-12-30": 35,
+   "2026-12-31": 2
   },
   "totals": {
-   "commits": 436,
-   "issues": 5,
+   "commits": 438,
+   "issues": 40,
    "prs": 22,
    "reviews": 0,
    "restricted": 0
   }
  },
- "updated": "2026-12-30T10:52:21+00:00"
+ "updated": "2026-12-31T11:09:34+00:00"
 }
